@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:media="http://search.yahoo.com/mrss/" version="2.0">
+  <channel>
+    <title>The Thoughtful Spot</title>
+    <link>https://academy.sociocracy30.org/</link>
+    <description>A weekly newsletter by Lili David and James Priest about collaboration, learning and working together.</description>
+    <language>en</language>
+    <item>
+      <title>The one thing collaboration cannot do without</title>
+      <link>https://preview.mailerlite.io/preview/188860/emails/206310204506113578</link>
+      <description>What happens when goodwill is no longer there, and what can we do to prepare for that possibility?</description>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">thoughtful-spot-001</guid>
+      <media:content url="https://storage.mlcdn.com/account_image/188860/5Nx9jQt45XmV7rvmeNubiODFgagXeviNbAK6g6Uk.png" medium="image" type="image/png" />
+      <media:thumbnail url="https://storage.mlcdn.com/account_image/188860/5Nx9jQt45XmV7rvmeNubiODFgagXeviNbAK6g6Uk.png" />
+    </item>
+  </channel>
+</rss>
